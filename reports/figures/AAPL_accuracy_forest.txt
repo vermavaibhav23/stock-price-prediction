@@ -1,0 +1,5 @@
+Accuracy: 0.4693
+Precision: 0.5694
+Recall: 0.1962
+F1: 0.2918
+ROC-AUC: 0.4812
